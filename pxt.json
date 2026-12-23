@@ -1,0 +1,45 @@
+{
+    "name": "maqueenPlusV3",
+    "version": "0.1.0",
+    "description": "MakeCode extension for Maqueen Plus V3, a programming robot for STEAM education.",
+    "license": "MIT",
+    "dependencies": {
+        "core": "*",
+        "ir": "github:dfrobot/pxt-dfrobot_ir#v1.0.5",
+        "ws2812b": "github:microsoft/pxt-ws2812b#v0.1.2",
+        "matrixLidarDistance": "github:dfrobot/pxt-dfrobot_matrixlidardistancesensor#v1.1.2"
+    },
+    "files": [
+        "README.md",
+        "_locales/zh-cn/maqueenPlusV3-strings.json",
+        "_locales/zh-cn/maqueenPlusV3-jsdoc-strings.json",
+        "_locales/zh-tw/maqueenPlusV3-strings.json",
+        "_locales/zh-tw/maqueenPlusV3-jsdoc-strings.json",
+        "_locales/cs/maqueenPlusV3-strings.json",
+        "_locales/cs/maqueenPlusV3-jsdoc-strings.json",
+        "_locales/fr/maqueenPlusV3-strings.json",
+        "_locales/fr/maqueenPlusV3-jsdoc-strings.json",
+        "_locales/nl/maqueenPlusV3-strings.json",
+        "_locales/nl/maqueenPlusV3-jsdoc-strings.json",
+        "_locales/es-es/maqueenPlusV3-strings.json",
+        "_locales/es-es/maqueenPlusV3-jsdoc-strings.json",
+        "_locales/de/maqueenPlusV3-strings.json",
+        "_locales/de/maqueenPlusV3-jsdoc-strings.json",
+        "_locales/ko/maqueenPlusV3-strings.json",
+        "_locales/ko/maqueenPlusV3-jsdoc-strings.json",
+        "_locales/en/maqueenPlusV3-strings.json",
+        "_locales/en/maqueenPlusV3-jsdoc-strings.json",
+        "maqueenPlusV3.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "8.0.15",
+        "targetId": "microbit"
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "tsprj"
+}

@@ -1,0 +1,20 @@
+{
+    "maqueenPlusV3": "",
+    "maqueenPlusV3.I2CInit": "I2C initialisieren bis zum Erfolg",
+    "maqueenPlusV3.controlMotor": "Motormodul-Betrieb steuern",
+    "maqueenPlusV3.controlMotorStop": "Motormodul-Stopp steuern",
+    "maqueenPlusV3.controlLED": "Linke und rechte LED-Schalter steuern",
+    "maqueenPlusV3.readLineSensorState": "Status des Liniensensors abrufen. Gibt 0 zurück, wenn das Auto auf weißem Papier platziert wird, gibt 1 zurück, wenn das Auto in der Luft/auf schwarzem Papier platziert wird",
+    "maqueenPlusV3.readLineSensorData": "ADC-Daten des Liniensensors abrufen",
+    "maqueenPlusV3.readUltrasonic": "Daten des Ultraschallsensors abrufen (CM)",
+    "maqueenPlusV3.readVersion": "Versionsnummer abrufen",
+    "maqueenPlusV3.rgb": "Drei Grundfarben einstellen: Rot, Grün, Blau",
+    "maqueenPlusV3.ledRange": "RGB-LEDs, von der Startposition bis zur Endposition",
+    "maqueenPlusV3.setIndexColor": "Farbe der angegebenen LED einstellen",
+    "maqueenPlusV3.showColor": "Farbe aller RGB-LEDs einstellen",
+    "maqueenPlusV3.setBrightness": "Helligkeit der RGB-LEDs einstellen",
+    "maqueenPlusV3.ledBlank": "Alle RGB-LEDs ausschalten",
+    "maqueenPlusV3.ledRainbow": "Regenbogenfarben auf RGB-LEDs anzeigen",
+    "maqueenPlusV3.intersectionDetecting":"Rückgabewert: 1 ist eine Kreuzung, 2 ist eine Links- und Rechtskurve (T-Kreuzung), 3 ist eine Links- und Geradeaus-Kreuzung, 4 ist eine Rechts- und Geradeaus-Kreuzung",
+    "maqueenPlusV3.readRealTimeSpeed":"Rückgabewert-Einheit: Zentimeter pro Sekunde (cm/s)"
+} 
