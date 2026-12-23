@@ -404,7 +404,6 @@ namespace maqueenPlusV3 {
     
     //% block="read version"
     //% weight=30
-    //% advanced=true
     export function readVersion():string{
         let version;
         pins.i2cWriteNumber(I2CADDR, VERSION_CNT_REGISTER, NumberFormat.Int8LE);
@@ -451,7 +450,6 @@ namespace maqueenPlusV3 {
     */
     //% weight=2 blockGap=8
     //% blockId="neopixel_colors" block="%color"
-    //% advanced=true
     export function colors(color: NeoPixelColors): number {
         return color;
     }
