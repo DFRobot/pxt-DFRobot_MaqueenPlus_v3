@@ -27,7 +27,7 @@
     "maqueenPlusV3.rgb|block": "红|%r绿|%g蓝|%b",
     "maqueenPlusV3.ledRainbow|block": "RGB 设置引脚%pin 显示彩虹色从|%startHue 到|%endHue",
     "maqueenPlusV3.ledBlank|block": "设置引脚%pin 关闭全部RGB",
-    "maqueenPlusV3.I2CInit|block": "初始化麦昆v3",
+    "maqueenPlusV3.I2CInit|block": "初始化麦昆Plus",
     "maqueenPlusV3.NeoPixelColors.Red|block": "红",
     "maqueenPlusV3.NeoPixelColors.Orange|block": "橙",
     "maqueenPlusV3.NeoPixelColors.Yellow|block": "黄",
@@ -86,6 +86,6 @@
     "maqueenPlusV3.SpeedDirection.SpeedCCW|block": "后退",
     "maqueenPlusV3.MyInterruption.Allowed|block": "允许",
     "maqueenPlusV3.MyInterruption.NotAllowed|block": "不允许",
-    "maqueenPlusV3|block": "麦昆v3",
-    "{id:category}maqueenPlusV3": "麦昆v3"
+    "maqueenPlusV3|block": "麦昆Plus V3",
+    "{id:category}maqueenPlusV3": "麦昆Plus V3"
 }

@@ -45,7 +45,7 @@
     "maqueenPlusV3.NeoPixelColors": "Definice nejběžnějších barev.",
     "maqueenPlusV3.intersectionDetecting": "Návratová hodnota: 1 představuje křižovatku, 2 představuje křižovatku pro odbočení vlevo a vpravo (T-křižovatku), 3 představuje křižovatku pro odbočení vlevo a jízdu rovně, 4 představuje křižovatku pro odbočení vpravo a jízdu rovně.",
     "maqueenPlusV3.readRealTimeSpeed": "Návratová hodnota jednotky: centimetry za sekundu (cm/s)",
-    "maqueenPlusV3": "Rozšíření pro DFRobot Maqueen v3",
+    "maqueenPlusV3": "Rozšíření pro DFRobot Maqueen Plus V3",
     "IR.IR_read": "Přečte hodnotu z infra přijímače.",
     "IR.IR_callbackUser": "Automaticky spustí daný blok kódu poté, co infra přijímač zpracuje příchozí zprávu.",
     "IR.IR_callbackUser|param|cb": "Blok kódu, který bude spuštěn. Jako parametr musí tento blok akceptovat hodnotu přijaté zprávy."

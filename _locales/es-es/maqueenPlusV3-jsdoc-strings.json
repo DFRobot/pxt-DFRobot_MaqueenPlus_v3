@@ -19,5 +19,5 @@
     "maqueenPlusV3.NeoPixelColors": "Definición de los colores más comunes.",
     "maqueenPlusV3.intersectionDetecting": "Valor de retorno: 1 representa una intersección, 2 representa una intersección en T (giro a la izquierda y derecha), 3 representa una intersección con giro a la izquierda y avance recto, 4 representa una intersección con giro a la derecha y avance recto.",
     "maqueenPlusV3.readRealTimeSpeed": "Unidad del valor de retorno: centímetros por segundo (cm/s)",
-    "maqueenPlusV3": "Extensión para DFRobot Maqueen v3"
+    "maqueenPlusV3": "Extensión para DFRobot Maqueen Plus V3"
 }

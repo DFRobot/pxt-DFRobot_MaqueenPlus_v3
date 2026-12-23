@@ -14,7 +14,7 @@
   "maqueenPlusV3.setBrightness|block":"définir luminosité des LEDs RGB à |%brightness",
   "maqueenPlusV3.setIndexColor|block":"allumer LED RGB |%index avec couleur |%rgb",
   "maqueenPlusV3.showColor|block":"allumer toutes les LEDs RGB avec |%rgb",
-  "maqueenPlusV3|block":"Maqueen v3",
+  "maqueenPlusV3|block":"Maqueen Plus V3",
   "maqueenPlusV3.MyEnumDir.eBackward|block":"en arrière",
   "maqueenPlusV3.MyEnumDir.eForward|block":"en avant",
   "maqueenPlusV3.MyEnumLed.eAllLed|block":"deux LEDs",
@@ -86,6 +86,6 @@
   "maqueenPlusV3.DirectionType2.Right|block": "droite",
   "maqueenPlusV3.SpeedDirection.SpeedCW|block": "Avancer",
   "maqueenPlusV3.SpeedDirection.SpeedCCW|block": "Reculer",
-  "{id:category}maqueenPlusV3":"Maqueen v3",
+  "{id:category}maqueenPlusV3":"Maqueen Plus V3",
   "{id:category}Ws2812b":"Ws2812b"
 }

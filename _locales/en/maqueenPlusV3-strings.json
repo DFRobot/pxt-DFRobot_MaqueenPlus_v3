@@ -27,7 +27,7 @@
     "maqueenPlusV3.rgb|block": "Red|%r Green|%g Blue|%b",
     "maqueenPlusV3.ledRainbow|block": "RGB set pin %pin display rainbow color from |%startHue to |%endHue",
     "maqueenPlusV3.ledBlank|block": "Set pin %pin turn off all RGB",
-    "maqueenPlusV3.I2CInit|block": "Initialize Maqueen v3",
+    "maqueenPlusV3.I2CInit|block": "Initialize Maqueen Plus",
     "maqueenPlusV3.NeoPixelColors.Red|block": "Red",
     "maqueenPlusV3.NeoPixelColors.Orange|block": "Orange",
     "maqueenPlusV3.NeoPixelColors.Yellow|block": "Yellow",
@@ -86,6 +86,6 @@
     "maqueenPlusV3.SpeedDirection.SpeedCCW|block": "Backward",
     "maqueenPlusV3.MyInterruption.Allowed|block": "Allowed",
     "maqueenPlusV3.MyInterruption.NotAllowed|block": "Not allowed",
-    "maqueenPlusV3|block": "Maqueen v3",
-    "{id:category}maqueenPlusV3": "Maqueen v3"
+    "maqueenPlusV3|block": "Maqueen Plus V3",
+    "{id:category}maqueenPlusV3": "Maqueen Plus V3"
 } 

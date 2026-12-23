@@ -14,7 +14,7 @@
   "maqueenPlusV3.setBrightness|block": "establecer brillo de los LEDs RGB en |%brightness",
   "maqueenPlusV3.setIndexColor|block": "establecer PIN|%pin luz RGB |%index mostrar color|%rgb=neopixel_colors",
   "maqueenPlusV3.showColor|block": "establecer PIN|%pin mostrar  RGB color|%rgb=neopixel_colors",
-  "maqueenPlusV3|block": "Maqueen v3",
+  "maqueenPlusV3|block": "Maqueen Plus V3",
   "maqueenPlusV3.MyEnumDir.Backward|block": "hacia atrás",
   "maqueenPlusV3.MyEnumDir.Forward|block": "hacia adelante",
   "maqueenPlusV3.MyEnumLed.AllLed|block": "dos LEDs",
@@ -88,6 +88,6 @@
   "maqueenPlusV3.DirectionType2.Right|block": "derecha",
   "maqueenPlusV3.SpeedDirection.SpeedCW|block": "Avanzar",
   "maqueenPlusV3.SpeedDirection.SpeedCCW|block": "Retroceder",
-  "{id:category}maqueenPlusV3": "Maqueen v3",
+  "{id:category}maqueenPlusV3": "Maqueen Plus V3",
   "{id:category}Ws2812b": "Ws2812b"
 }

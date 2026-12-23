@@ -86,6 +86,6 @@
     "maqueenPlusV3.SpeedDirection.SpeedCCW|block": "후진",
     "maqueenPlusV3.MyInterruption.Allowed|block": "허용",
     "maqueenPlusV3.MyInterruption.NotAllowed|block": "허용 안함",
-    "maqueenPlusV3|block": "마퀸 v3",
-    "{id:category}maqueenPlusV3": "마퀸 v3"
+    "maqueenPlusV3|block": "마퀸플러스 V3",
+    "{id:category}maqueenPlusV3": "마퀸플러스 V3"
 }

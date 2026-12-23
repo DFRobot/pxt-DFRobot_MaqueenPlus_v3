@@ -1,5 +1,5 @@
 {
-  "maqueenPlusV3.I2CInit|block": "initialisiere Maqueen v3",
+  "maqueenPlusV3.I2CInit|block": "initialisiere Maqueen Plus",
   "maqueenPlusV3.controlLED|block": "schalte %eled %eSwitch",
   "maqueenPlusV3.controlMotorStop|block": "stop %emotor",
   "maqueenPlusV3.controlMotor|block": "steuere %emotor %edir|, Geschwindigkeit %speed",
@@ -14,7 +14,7 @@
   "maqueenPlusV3.setBrightness|block": "setze die Helligkeit der RGB LEDs auf|%brightness",
   "maqueenPlusV3.setIndexColor|block": "setze die RGB LED|%index auf |%rgb",
   "maqueenPlusV3.showColor|block": "setze alle RGB LEDs auf |%rgb",
-  "maqueenPlusV3|block": "Maqueen v3",
+  "maqueenPlusV3|block": "Maqueen Plus V3",
   "maqueenPlusV3.MyEnumDir.Backward|block": "rückwärts",
   "maqueenPlusV3.MyEnumDir.Forward|block": "vorwärts",
   "maqueenPlusV3.MyEnumLed.AllLed|block": "beide LEDs",
@@ -40,6 +40,6 @@
   "maqueenPlusV3.NeoPixelColors.Violet|block": "violet",
   "maqueenPlusV3.NeoPixelColors.White|block": "weiß",
   "maqueenPlusV3.NeoPixelColors.Yellow|block": "gelb",
-  "{id:category}maqueenPlusV3": "Maqueen v3",
+  "{id:category}maqueenPlusV3": "Maqueen Plus V3",
   "{id:category}Ws2812b": "Ws2812b"
 }

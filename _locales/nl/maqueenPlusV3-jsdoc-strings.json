@@ -19,5 +19,5 @@
     "maqueenPlusV3.NeoPixelColors": "Definitie van de meest voorkomende kleuren.",
     "maqueenPlusV3.intersectionDetecting": "Returnwaarde: 1 vertegenwoordigt een kruispunt, 2 vertegenwoordigt een T-kruising (links en rechts afslaan), 3 vertegenwoordigt een kruising om linksaf te slaan en rechtdoor te rijden, 4 vertegenwoordigt een kruising om rechtsaf te slaan en rechtdoor te rijden.",
     "maqueenPlusV3.readRealTimeSpeed": "Returnwaarde-eenheid: centimeters per seconde (cm/s)",
-    "maqueenPlusV3": "Uitbreiding voor DFRobot Maqueen v3"
+    "maqueenPlusV3": "Uitbreiding voor DFRobot Maqueen Plus V3"
 }

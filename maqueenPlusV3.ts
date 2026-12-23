@@ -15,7 +15,7 @@ const enum PatrolSpeed {
 /**
  * Custom graphic block
  */
-//% weight=100 color=#0fbc11 icon="\uf067" block="Maqueen v3"
+//% weight=100 color=#0fbc11 icon="\uf067" block="Maqueen Plus V3"
 namespace maqueenPlusV3 {
 
     //Motor selection enumeration

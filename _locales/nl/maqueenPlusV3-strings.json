@@ -14,7 +14,7 @@
     "maqueenPlusV3.readLineSensorState|block": "lees de status van de lijnsensor %eline",
     "maqueenPlusV3.readLineSensorData|block": "lees de analoge lichtwaarde van de lijnsensor %eline",
     "maqueenPlusV3.readUltrasonic|block": "stel ultrasoon TRIG-pin %trig in, ECHO-pin %echo, en verkrijg afstand in cm",
-    "maqueenPlusV3.readVersion|block": "lees het versienummer van de Maqueen v3 robot",
+    "maqueenPlusV3.readVersion|block": "lees het versienummer van de Maqueen Plus robot",
     "maqueenPlusV3.controlMotorStop|block": "stop %emotor",
     "maqueenPlusV3.IR_read|block": "lees infrarood sleutelwaarde",
     "maqueenPlusV3.IR_callbackUser|block": "bij ontvangst van infrarood",
@@ -31,7 +31,7 @@
     "maqueenPlusV3.rgb|block": "rood %r groen %g blauw %b",
     "maqueenPlusV3.ledRainbow|block": "op %pin toon regenboog op alle RGB LED's van %startHue tot %endHue",
     "maqueenPlusV3.ledBlank|block": "op %pin schakel alle RGB LED's uit",
-    "maqueenPlusV3.I2CInit|block": "initialiseer de Maqueen v3 robot",
+    "maqueenPlusV3.I2CInit|block": "initialiseer de Maqueen Plus robot",
     "maqueenPlusV3.NeoPixelColors.Red|block": "rood",
     "maqueenPlusV3.NeoPixelColors.Orange|block": "oranje",
     "maqueenPlusV3.NeoPixelColors.Yellow|block": "geel",
@@ -90,6 +90,6 @@
     "maqueenPlusV3.SpeedDirection.SpeedCCW|block": "Achteruit",
     "maqueenPlusV3.MyInterruption.Allowed|block": "Toegestaan",
     "maqueenPlusV3.MyInterruption.NotAllowed|block": "Niet toegestaan",
-    "maqueenPlusV3|block": "Maqueen v3",
-    "{id:category}maqueenPlusV3": "Maqueen v3"
+    "maqueenPlusV3|block": "Maqueen Plus V3",
+    "{id:category}maqueenPlusV3": "Maqueen Plus V3"
 }
